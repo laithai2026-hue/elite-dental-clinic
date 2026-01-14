@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Dental Clinic - عيادة النخبة لطب الأسنان | Amman, Jordan</title>
+    <meta name="description" content="Elite VIP dental clinic in Amman, Jordan. World-class cosmetic dentistry, dental implants, and Hollywood smile treatments.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * { font-family: 'Inter', sans-serif; }
+        html { scroll-behavior: smooth; }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.2);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(37, 99, 235, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 via-white to-blue-50">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-xl flex items-center justify-center text-white text-2xl font-bold shadow-lg">E</div>
+                    <div>
+                        <h1 class="text-2xl font-bold gradient-text">Elite Dental</h1>
+                        <p class="text-xs text-gray-600">Amman's Premier Clinic</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">الخدمات</a>
+                    <a href="#team" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">فريقنا</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">آراء المرضى</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">اتصل بنا</a>
+                    <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-6 py-2.5 rounded-full hover:shadow-xl transition-all duration-300 font-medium">احجز استشارة VIP</button>
+                </div>
+
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-6 py-4 space-y-4">
+                <a href="#services" class="block text-gray-700 hover:text-blue-600">الخدمات</a>
+                <a href="#team" class="block text-gray-700 hover:text-blue-600">فريقنا</a>
+                <a href="#testimonials" class="block text-gray-700 hover:text-blue-600">آراء المرضى</a>
+                <a href="#contact" class="block text-gray-700 hover:text-blue-600">اتصل بنا</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-semibold inline-block">🏆 عيادة حائزة على جوائز عالمية</span>
+                    <h1 class="text-5xl md:text-6xl font-bold leading-tight">
+                        <span class="gradient-text">رعاية أسنان النخبة</span><br>
+                        <span class="text-gray-800">لابتسامات استثنائية</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 leading-relaxed">اختبر طب الأسنان على المستوى العالمي في عمّان. عيادتنا الـ VIP تجمع بين أحدث التقنيات، أطباء مشهورين عالمياً، والراحة الفاخرة لتقديم ابتسامات تُغيّر حياتك.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-4 rounded-full hover:shadow-2xl transition-all duration-300 font-semibold">احجز استشارة خاصة →</button>
+                        <button class="border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-full hover:bg-blue-50 transition-all duration-300 font-semibold">جولة افتراضية</button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-blue-600 rounded-3xl transform rotate-3 opacity-20"></div>
+                    <div class="relative bg-gradient-to-br from-blue-50 to-white p-8 rounded-3xl shadow-2xl border border-blue-100">
+                        <div class="aspect-square bg-gradient-to-br from-blue-600 to-blue-800 rounded-2xl flex items-center justify-center text-white text-8xl">😁</div>
+                        <div class="mt-6 grid grid-cols-3 gap-4">
+                            <div class="bg-white p-4 rounded-xl shadow-md text-center hover-lift">
+                                <div class="text-2xl font-bold text-blue-600">18+</div>
+                                <div class="text-xs text-gray-600 mt-1">سنة خبرة</div>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl shadow-md text-center hover-lift">
+                                <div class="text-2xl font-bold text-blue-600">15K+</div>
+                                <div class="text-xs text-gray-600 mt-1">مريض سعيد</div>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl shadow-md text-center hover-lift">
+                                <div class="text-2xl font-bold text-blue-600">98%</div>
+                                <div class="text-xs text-gray-600 mt-1">رضا المرضى</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4"><span class="gradient-text">الخدمات المميزة</span></h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">حلول شاملة لطب الأسنان باستخدام أحدث التقنيات من أوروبا والولايات المتحدة</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-gradient-to-br from-white to-blue-50 p-8 rounded-2xl shadow-lg border border-blue-100 transition-all duration-300">
+                    <div class="text-5xl mb-4">✨</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">طب الأسنان التجميلي</h3>
+                    <p class="text-gray-600 mb-4">حوّل ابتسامتك بإجراءات جمالية متقدمة</p>
+                    <div class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm inline-block">تصميم رقمي للابتسامة، تصوير 3D</div>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-white to-blue-50 p-8 rounded-2xl shadow-lg border border-blue-100 transition-all duration-300">
+                    <div class="text-5xl mb-4">🦷</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">زراعة الأسنان</h3>
+                    <p class="text-gray-600 mb-4">استبدال دائم للأسنان بدقة التيتانيوم</p>
+                    <div class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm inline-block">جراحة موجهة بالكمبيوتر، زرعات سويسرية</div>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-white to-blue-50 p-8 rounded-2xl shadow-lg border border-blue-100 transition-all duration-300">
+                    <div class="text-5xl mb-4">💎</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">ابتسامة هوليوود</h3>
+                    <p class="text-gray-600 mb-4">تحويلات ابتسامة بمستوى المشاهير</p>
+                    <div class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm inline-block">قشور بورسلين فاخرة، تصميم بالذكاء الاصطناعي</div>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-white to-blue-50 p-8 rounded-2xl shadow-lg border border-blue-100 transition-all duration-300">
+                    <div class="text-5xl mb-4">📐</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">تقويم الأسنان</h3>
+                    <p class="text-gray-600 mb-4">أنظمة تقويم شفافة ومتقدمة</p>
+                    <div class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm inline-block">مقومات شفافة، تخطيط علاجي 3D</div>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-white to-blue-50 p-8 rounded-2xl shadow-lg border border-blue-100 transition-all duration-300">
+                    <div class="text-5xl mb-4">⚡</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">تبييض الأسنان</h3>
+                    <p class="text-gray-600 mb-4">تبييض احترافي حتى 8 درجات أكثر إشراقاً</p>
+                    <div class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm inline-block">تبييض بالليزر، تقنية UV</div>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-white to-blue-50 p-8 rounded-2xl shadow-lg border border-blue-100 transition-all duration-300">
+                    <div class="text-5xl mb-4">🔬</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">جراحة الفم</h3>
+                    <p class="text-gray-600 mb-4">إجراءات جراحية متقدمة بكل راحة</p>
+                    <div class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm inline-block">طفيفة التوغل، خيارات تخدير</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="py-20 px-6 bg-gradient-to-br from-slate-50 to-blue-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4"><span class="gradient-text">الفريق الطبي النخبة</span></h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">أطباء متخصصون مدربون عالمياً ملتزمون بابتسامتك المثالية</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover-lift">
+                    <div class="bg-gradient-to-br from-blue-600 to-blue-800 h-48 flex items-center justify-center text-8xl">👩‍⚕️</div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-1">د. سارة المنصور</h3>
+                        <p class="text-blue-600 font-semibold mb-3">كبيرة أطباء الأسنان</p>
+                        <div class="space-y-2 text-sm text-gray-600 mb-4">
+                            <p><strong>التخصص:</strong> طب الأسنان التجميلي والترميمي</p>
+                            <p><strong>الخبرة:</strong> 18 سنة</p>
+                            <p class="text-xs leading-relaxed"><strong>التعليم:</strong> DDS - جامعة هارفارد، زمالة - الأكاديمية السويسرية</p>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-semibold">احجز مع د. سارة</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover-lift">
+                    <div class="bg-gradient-to-br from-blue-600 to-blue-800 h-48 flex items-center justify-center text-8xl">👨‍⚕️</div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-1">د. عمر خليل</h3>
+                        <p class="text-blue-600 font-semibold mb-3">أخصائي زراعة الأسنان</p>
+                        <div class="space-y-2 text-sm text-gray-600 mb-4">
+                            <p><strong>التخصص:</strong> جراحة الفم وزراعة الأسنان</p>
+                            <p><strong>الخبرة:</strong> 15 سنة</p>
+                            <p class="text-xs leading-relaxed"><strong>التعليم:</strong> DMD - جامعة بنسلفانيا، أخصائي زراعة معتمد</p>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-semibold">احجز مع د. عمر</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover-lift">
+                    <div class="bg-gradient-to-br from-blue-600 to-blue-800 h-48 flex items-center justify-center text-8xl">👩‍⚕️</div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-1">د. لينا حسان</h3>
+                        <p class="text-blue-600 font-semibold mb-3">مديرة التقويم</p>
+                        <div class="space-y-2 text-sm text-gray-600 mb-4">
+                            <p><strong>التخصص:</strong> Invisalign والمقومات الشفافة</p>
+                            <p><strong>الخبرة:</strong> 12 سنة</p>
+                            <p class="text-xs leading-relaxed"><strong>التعليم:</strong> DDS - كينجز كوليدج لندن، Invisalign Diamond</p>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-semibold">احجز مع د. لينا</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4"><span class="gradient-text">آراء مرضانا</span></h2>
+                <p class="text-xl text-gray-600">اسمع من مرضانا VIP</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg border border-blue-100">
+                    <div class="flex mb-4"><span class="text-yellow-400">★★★★★</span></div>
+                    <p class="text-gray-700 mb-4 italic">"المعاملة VIP هنا لا مثيل لها. ابتسامتي هوليوود فاقت كل التوقعات. د. سارة فنانة حقيقية."</p>
+                    <p class="font-semibold text-gray-800">— نور الأحمد</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg border border-blue-100">
+                    <div class="flex mb-4"><span class="text-yellow-400">★★★★★</span></div>
+                    <p class="text-gray-700 mb-4 italic">"من الاستشارة للنتيجة النهائية، كل شيء كان مثالي. العيادة تشعرك كأنك في منتجع صحي فاخر."</p>
+                    <p class="font-semibold text-gray-800">— كريم منصور</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg border border-blue-100">
+                    <div class="flex mb-4"><span class="text-yellow-400">★★★★★</span></div>
+                    <p class="text-gray-700 mb-4 italic">"سافرت من دبي لخدماتهم. يستحق كل لحظة. التكنولوجيا والخبرة على مستوى عالمي."</p>
+                    <p class="font-semibold text-gray-800">— ليلى إبراهيم</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div class="bg-gradient-to-br from-blue-600 to-blue-700 p-6 rounded-xl text-white hover-lift">
+                    <div class="text-4xl mb-3">🏅</div>
+                    <h4 class="font-bold text-lg">معتمد ISO</h4>
+                    <p class="text-sm text-blue-100">المعايير الدولية</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-600 to-blue-700 p-6 rounded-xl text-white hover-lift">
+                    <div class="text-4xl mb-3">⭐</div>
+                    <h4 class="font-bold text-lg">معتمد JCI</h4>
+                    <p class="text-sm text-blue-100">التميز الصحي العالمي</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-600 to-blue-700 p-6 rounded-xl text-white hover-lift">
+                    <div class="text-4xl mb-3">🇪🇺</div>
+                    <h4 class="font-bold text-lg">المعايير الأوروبية</h4>
+                    <p class="text-sm text-blue-100">امتثال الاتحاد الأوروبي</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-600 to-blue-700 p-6 rounded-xl text-white hover-lift">
+                    <div class="text-4xl mb-3">🇺🇸</div>
+                    <h4 class="font-bold text-lg">عضو ADA</h4>
+                    <p class="text-sm text-blue-100">جمعية طب الأسنان الأمريكية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 px-6 bg-gradient-to-br from-blue-900 to-blue-700 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">تواصل معنا</h2>
+                    <p class="text-blue-100 text-lg mb-8">احجز استشارتك VIP اليوم واختبر رعاية الأسنان النخبة</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="text-3xl">📍</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">الموقع</h4>
+                                <p class="text-blue-100">عبدون، عمّان، الأردن<br>برج طبي فاخر، الطابق الخامس</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="text-3xl">📞</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">الهاتف</h4>
+                                <p class="text-blue-100">+962 6 XXX XXXX</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="text-3xl">💬</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">واتساب</h4>
+                                <p class="text-blue-100">+962 7X XXX XXXX</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="text-3xl">📧</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">البريد الإلكتروني</h4>
+                                <p class="text-blue-100">info@elitedental.jo</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="text-3xl">🕐</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">ساعات العمل</h4>
+                                <p class="text-blue-100">السبت - الخميس: 9:00 ص - 8:00 م<br>الجمعة: مغلق</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20">
+                    <h3 class="text-2xl font-bold mb-6">احجز استشارتك VIP</h3>
+                    <div class="space-y-4">
+                        <input type="text" placeholder="الاسم الكامل" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-blue-200 focus:outline-none focus:border-white">
+                        <input type="tel" placeholder="رقم الهاتف" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-blue-200 focus:outline-none focus:border-white">
+                        <input type="email" placeholder="البريد الإلكتروني" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-blue-200 focus:outline-none focus:border-white">
+                        <select class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white focus:outline-none focus:border-white">
+                            <option value="" class="text-gray-800">اختر الخدمة</option>
+                            <option value="cosmetic" class="text-gray-800">طب الأسنان التجميلي</option>
+                            <option value="implants" class="text-gray-800">زراعة الأسنان</option>
+                            <option value="hollywood" class="text-gray-800">ابتسامة هوليوود</option>
+                            <option value="orthodontics" class="text-gray-800">تقويم الأسنان</option>
+                        </select>
+                        <textarea placeholder="رسالة (اختياري)" rows="3" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-blue-200 focus:outline-none focus:border-white"></textarea>
+                        <button onclick="alert('شكراً لاختيارك عيادة Elite Dental! سيتصل بك منسق المرضى VIP خلال ساعتين لتأكيد استشارتك الخاصة.')" class="w-full bg-white text-blue-700 py-4 rounded-lg font-bold hover:bg-blue-50 transition-colors">📅 حدد موعد VIP</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="flex items-center justify-center space-x-3 space-x-reverse mb-6">
+                <div class="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-xl flex items-center justify-center text-white text-2xl font-bold">E</div>
+                <div class="text-right">
+                    <h3 class="text-xl font-bold text-white">Elite Dental Clinic</h3>
+                    <p class="text-sm text-gray-400">عمّان، الأردن</p>
+                </div>
+            </div>
+            <p class="mb-4">© 2026 Elite Dental Clinic. جميع الحقوق محفوظة.</p>
+            <p class="text-sm">ابتسامتك هي تحفتنا الفنية. اختبر التميز في طب الأسنان.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.remove('bg-transparent');
+                navbar.classList.add('bg-white', 'shadow-lg', 'backdrop-blur-md');
+            } else {
+                navbar.classList.add('bg-transparent');
+                navbar.classList.remove('bg-white', 'shadow-lg', 'backdrop-blur-md');
+            }
+        });
+    </script>
+</body>
+</html>
